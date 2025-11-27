@@ -1,5 +1,5 @@
-# ecommerce1.0-mernStack
-project for study purpose
+# ecommerce-mernStack project
+Dự án cuối kì React
 ## Review project
 
 ## Trang chủ:
